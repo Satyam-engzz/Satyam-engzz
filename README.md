@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi! <br>I'm a Student and aspiring developer learning Python, web development, and automation.<br>I enjoy building small projects, experimenting with new ideas!
+Hi! <br>I'm a **Student** and aspiring developer learning *Python*, **web development**, and **automation**.<br>I enjoy building small projects, experimenting with new ideas!
 
 
 ## 🌐 Socials:
@@ -13,6 +13,6 @@ Hi! <br>I'm a Student and aspiring developer learning Python, web development, a
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Satyam-engzz&theme=rose&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=Satyam-engzz&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 

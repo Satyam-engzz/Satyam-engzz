@@ -2,7 +2,7 @@
 Hi! <br>I'm a **Student** and aspiring developer learning *Python*, **web development**, and **automation**.<br>I enjoy building small projects, experimenting with new ideas!
 
 
-##  Socials:
+##  Connect:
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:satyamnirala.jee@gmail.com) 
 
 #  Tech Stack:
